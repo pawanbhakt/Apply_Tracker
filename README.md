@@ -32,7 +32,9 @@ Points: +1 per application, +5 for hitting your daily goal, +25 for a
   Limits: Free 2/day, Pro/Team 10/day.
 - **Community:** public posts feed (text + image URL) — the start of the
   LinkedIn-like vision. Good news welcome; do not share offer letters or
-  documents.
+  documents. The feed shows **only posts written by members** — job listings
+  and closing deadlines never appear here; they live on the Jobs tab and in
+  the Applications tracker.
 - **Admin (owner only):** overview, edit Pro/Team prices, feature switches,
   announcements, CSV export of all applications, website analytics
   (visitors/signups/logins today, 14-day table, conversion, latest signups).

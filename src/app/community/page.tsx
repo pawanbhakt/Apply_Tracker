@@ -29,7 +29,11 @@ export default function CommunityPage() {
       <h1>Community</h1>
       <p className="muted">
         A LinkedIn-like feed for everyone — share stories, pictures and wins from
-        your job search. Keep it kind: good news welcome, documents and offer
+        your job search. This feed shows <b>only posts written by members</b> —
+        for example, someone sharing that they got a new job or an interview.
+        Job listings and closing deadlines do <b>not</b> belong here; they live
+        on the <a href="/jobs">Jobs tab</a> and in your Applications tracker.
+        Keep it kind: good news welcome, documents and offer
         letters should not be shared.
       </p>
       <div className="card">
