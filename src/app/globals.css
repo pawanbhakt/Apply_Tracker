@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: #1a1a2e; background: #f6f7fb; }
+a { color: #1d4ed8; }
+header.nav { background: #111827; color: #fff; padding: 12px 20px; display: flex; gap: 18px; align-items: center; flex-wrap: wrap; }
+header.nav a { color: #e5e7eb; text-decoration: none; font-size: 14px; }
+header.nav a.brand { color: #fff; font-weight: 800; font-size: 18px; }
+main { max-width: 1080px; margin: 0 auto; padding: 24px 16px 64px; }
+.card { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 20px; margin-bottom: 16px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px; }
+.stat { background: #fff; border: 1px solid #e5e7eb; border-radius: 12px; padding: 16px; }
+.stat b { font-size: 28px; display: block; }
+.stat span { color: #6b7280; font-size: 13px; }
+button, .btn { background: #1d4ed8; color: #fff; border: 0; border-radius: 8px; padding: 10px 16px; font-size: 14px; cursor: pointer; text-decoration: none; display: inline-block; }
+button.secondary, .btn.secondary { background: #e5e7eb; color: #111827; }
+button:disabled { opacity: .5; cursor: not-allowed; }
+input, select, textarea { width: 100%; padding: 10px; border: 1px solid #d1d5db; border-radius: 8px; font-size: 14px; margin: 4px 0 12px; background: #fff; }
+label { font-size: 13px; font-weight: 600; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 8px; border-bottom: 1px solid #e5e7eb; vertical-align: top; }
+.badge { display: inline-block; background: #dbeafe; color: #1e40af; border-radius: 999px; padding: 2px 10px; font-size: 12px; margin-right: 4px; }
+.badge.warn { background: #fef3c7; color: #92400e; }
+.muted { color: #6b7280; font-size: 13px; }
+.hero { text-align: center; padding: 48px 16px 32px; }
+.hero h1 { font-size: 40px; margin: 0 0 12px; }
+.plans { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.plan { background: #fff; border: 2px solid #e5e7eb; border-radius: 12px; padding: 20px; }
+.plan.pop { border-color: #1d4ed8; }
+.plan h3 { margin-top: 0; }
+.price { font-size: 28px; font-weight: 800; }
+pre { white-space: pre-wrap; word-break: break-word; background: #f9fafb; padding: 12px; border-radius: 8px; font-size: 13px; }
+.progress { height: 10px; background: #e5e7eb; border-radius: 999px; overflow: hidden; }
+.progress > div { height: 100%; background: #1d4ed8; }

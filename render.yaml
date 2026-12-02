@@ -1,0 +1,33 @@
+# Render Blueprint — ApplyTrack (Web Service + managed Postgres).
+# Deploy: connect this repo in Render, then "New from Blueprint" / apply this file.
+# This is a Web Service on purpose: a Static Site cannot run accounts,
+# a database, Gmail sync or payments.
+
+services:
+  - type: web
+    name: applytrack
+    env: node
+    plan: starter
+    buildCommand: npm install && npx prisma migrate deploy && npm run build
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: applytrack-db
+          property: connectionString
+      - key: NEXTAUTH_SECRET
+        generateValue: true
+      - key: OWNER_EMAIL
+        value: pawanbhakt171@gmail.com
+      - key: NEXT_PUBLIC_APP_URL
+        value: https://applytrack.onrender.com
+      # Optional — set in the Render dashboard after deploy:
+      # - ADZUNA_APP_ID
+      # - ADZUNA_APP_KEY
+      # - ADZUNA_COUNTRY (default gb)
+
+databases:
+  - name: applytrack-db
+    plan: starter
